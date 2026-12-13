@@ -6,6 +6,6 @@
         public string Name { get; set; }
         public string? Description { get; set; }
         public bool Status { get; set; }
-        public string Logo { get; set; } = "Default.png";
+        public string? Logo { get; set; }
     }
 }

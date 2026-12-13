@@ -1,0 +1,15 @@
+$kind: http-request
+url: https://localhost:7120/api/Admin/Category
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"tablet\",\r
+
+    \  \"description\": \"tabletssss\",\r
+
+    \  \"status\": true\r
+
+    }"
+order: 2000
